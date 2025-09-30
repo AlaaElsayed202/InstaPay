@@ -1,0 +1,72 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: #eeecec81;
+    flex: grow;
+  
+}
+header {
+background-image: url("./images/image.png");
+background-position: center;
+background-repeat: no-repeat;
+background-size: cover;
+width: 100%;
+height: 30vh;
+display: flex;
+justify-content: space-between;
+padding: 30px 30px;
+color: white;
+}
+.icons {
+    padding-top: 13px;
+      cursor: pointer;
+}
+
+#center-header {
+    text-align: center;
+    display: block;
+    margin: auto;
+    border: 3px solid #eeecec81;
+    background-color:#eeecec;
+    padding: 1rem 5rem;
+    margin-top: 9rem;
+    color: var(--bs-purple);
+  
+}
+
+.container1 {
+    border: 2px solid rgba(255, 254, 254, 0.537) ;
+    background-color: rgba(255, 254, 254, 0.537);
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px;
+}
+.icon {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.icon {
+    background-color: rgba(243, 173, 173, 0.485);
+}
+ i {
+    color: rgb(255, 142, 142);
+    cursor:pointer;
+ 
+}
+.icons i {
+    color:white
+}
+p{
+    cursor:pointer;
+} .Balance .showBalance {
+    background-color: var(--bs-purple);
+    color: #eeecec;
+    padding: .3rem 2rem;
+}

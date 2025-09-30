@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+      <link rel="shortcut icon" href="./images/fav.png" type="image/x-icon">
+    <link rel="stylesheet" href="insta.css">
+    
+    <title>InstaPay</title>
+</head>
+<body>
+
+<header class="header">
+<div class="icons">
+    <i class="fa-solid fa-bell"></i>
+<i class="fa-solid fa-circle-user"></i>
+<i class="fa-solid fa-sun custom-light-mode" id="lightModeBtn" title="Light Mode" onclick="toggle()"></i>
+
+
+
+</div>
+<div id="center-header">
+<h2>أدفع فواتيرك</h2>
+<h2>Pay Your bills</h2>
+</div>
+<div class="text-header">
+<h2>Good morning</h2>
+<p>A'laa Elsayed Ibrahim</p>
+</div>
+
+</header>
+
+<div class="container1 ">
+    <div class="part1 d-flex justify-content-between p-5 cursor-pointer " >
+        <p >Accout</p>
+      <p class="text-danger"> Mange</p>
+    </div>
+    <div class="part2 d-flex justify-content-between ">
+        <div class="right1  d-flex   gap-5">
+           <i class="fa-solid fa-user fa-3x pt-2" style="color: #555;"></i>
+            <div>
+                <p>Ale@instap.com</p>
+                <p>PrePaidxxxx2222</p>
+            </div>
+        </div >
+        <div>
+ <p class="left1 text-danger ">Check Balance</p>
+        </div>
+     
+    </div>
+<div class="d-flex flex-row gap-5 justify-content-center align-items-center">
+
+    <div class="d-flex align-items-center gap-2">
+    <span>sharing</span>
+      <i class="fa-solid fa-share-nodes"></i>
+  </div>
+
+  <div class="d-flex align-items-center gap-2">
+    <span>Linking</span>
+     <i class="fa-solid fa-link"></i>
+  </div>
+
+  <div class="d-flex align-items-center gap-2">
+    <span>Balance</span>
+        <i class="fa-solid fa-barcode"></i>
+  </div>
+
+</div>
+
+</div>
+
+<div class="container2  ">
+    <div class="d-flex justify-content-between p-5 cursor-pointer">
+        <p>Services</p>
+        <p class="text-danger">View All</p>
+    </div>
+</div>
+
+<div class="container my-4">
+  <div class="row g-3">
+
+
+    <div class="col-6 col-md-4">
+      <div class="card text-center p-3 shadow-sm">
+        <div class="icon rounded-3 mx-auto mb-2">
+          <i class="fa-solid fa-arrow-up-right-from-square fa-lg "></i>
+        </div>
+        <div >Send Money</div>
+      </div>
+    </div>
+
+
+    <div class="col-6 col-md-4">
+      <div class="card text-center p-3 shadow-sm">
+        <div class="icon  rounded-3 mx-auto mb-2">
+      <i class="fa-solid fa-download"></i>
+        </div>
+        <div>Collect Money</div>
+      </div>
+    </div>
+
+
+    <div class="col-6 col-md-4">
+      <div class="card text-center p-3 shadow-sm">
+        <div class="icon rounded-3 mx-auto mb-2">
+          <i class="fa-solid fa-file-invoice-dollar fa-lg "></i>
+        </div>
+        <div>Bill Payment</div>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4">
+      <div class="card text-center p-3 shadow-sm">
+        <div class="icon  rounded-3 mx-auto mb-2">
+          <i class="fa-solid fa-hand-holding-dollar fa-lg "></i>
+        </div>
+        <div>Donations</div>
+      </div>
+    </div>
+
+ 
+    <div class="col-6 col-md-4">
+      <div class="card text-center p-3 shadow-sm">
+        <div class="icon rounded-3 mx-auto mb-2">
+          <i class="fa-solid fa-building-columns fa-lg "></i>
+        </div>
+        <div>Manage Accounts</div>
+      </div>
+    </div>
+
+  
+    <div class="col-6 col-md-4">
+      <div class="card text-center p-3 shadow-sm">
+        <div class="icon rounded-3 mx-auto mb-2">
+          <i class="fa-solid fa-clock-rotate-left fa-lg "></i>
+        </div>
+        <div>Transaction History</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="contaier3 container-fluid w-100 ">
+  <h3 class="text-center mb-4">Transaction statement</h3>
+ <div class="container">
+    <div class="row g-3">
+      <!-- Balance Card -->
+      <div class="col-12 col-md-6 w-sm-75 w-100 d-flex justify-content-evenly gap-5 p-4">
+        <div class="p-3 border shadow bg-white rounded ">
+          <div class="d-flex flex-column gap-3 align-items-center justify-content-center">
+            <div class="Balance d-flex gap-5 ">
+             <h3 class="fs-5">Your Balance is: <span id="BalanceSpan">---</span></h3>
+            <button class="showBalance" onclick="showBalance()">showBalance</button>
+            </div>
+           
+            <div class="d-flex flex-column flex-sm-row gap-2">
+              <input placeholder="Enter Amount" class="form-control"/>
+              <button class="btn btn-success" onclick="deposit()">Deposit</button>
+              <button class="btn btn-danger" onclick="withdraw()">Withdraw</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      </div>
+  <table class="table table-danger">
+    <thead>
+      <tr>
+        <td>#</td>
+        <td>Date</td>
+        <td>Befor</td>
+        <td>Amout</td>
+        <td>Type</td>
+        <td>After</td>
+      </tr>
+    </thead>
+    <tbody>
+
+    </tbody>
+  </table>
+
+ </div>
+
+</div>
+  <script src="./insta.js" ></script>
+</body>
+</html>
